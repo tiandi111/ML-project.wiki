@@ -67,7 +67,9 @@ The project will be implementing on three stages.
 Currently, the first stage is going on, the prototype is close to finishing.
 	
 **6.	Reference:**
+
 The main reference including:
+
 [1] A FOOD IMAGE RECOGNITION SYSTEM WITH MULTIPLE KERNEL LEARNING
 Taichi Joutou and Keiji Yanai, Department of Computer Science, The University of Electro-Communications
 
