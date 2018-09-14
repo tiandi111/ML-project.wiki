@@ -26,7 +26,7 @@ This algorithm will apply both supervised and unsupervised learning methods. The
 The algorithm will use color histogram as color feature of the images. Color histogram is a global feature which reflect the overall color distribution of the images. This feature can be very useful in food type recognition because many different type of food has entirely different color histogram, such as steak and vegetables.
 
 Texture feature will be extracted by Gabor texture filter which can extract texture information of the images from different orientations and frequencies. We will only
-analyze the central part of the images because the “Food-11” images usually include the container, such as bowl and plate, which is used to contain food.
+analyze the central part of the images because the “Food-11” images usually include the container, such as bowl and plate, which is "noise" for the food part.
 	
 Bag-of-features is a method which can extract some key features of the images. The method will first pick some key points using SIFT (Scale-invariant feature transform). The benefit of SIFT is that it can extract key points even under bad environment, such as dim light, clutter and partial occlusion. Then, we will construct a feature library by classifying key points into some classes. After we obtaining the feature library, we can classify food into different classes according to how much frequent the certain features appear in the image (very similar to text classification method — bag of words). 
 
