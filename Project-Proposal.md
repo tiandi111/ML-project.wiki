@@ -1,4 +1,4 @@
-Project proposal
+**Project proposal**
  
 Project title: Food recognition and nutrients calculation system by Machine learning technique
 
@@ -11,15 +11,15 @@ UIN: 327003947
 Statement: This proposal refers several papers, but the main idea is raised by the author independently.
 
 
-1.	Project Introduction:
+**1.	Project Introduction:**
 
 This project aims to develop an accurate algorithm which can accurately recognize different types of food and calculate the nutrients content, especially carbohydrate, protein and fat, in the food. This algorithm could be used to guide people to eat cleaner, healthier and more scientific. With this algorithm, we can develop an application either on ipad or mobile phone which provides an easy access for people to evaluate the nutrient value of their food.
 
-2.	Why is it needed?
+**2.	Why is it needed?**
 
 Particularly, this application could be used by diabetics to control carbohydrate intake, people who want to lose weight to control calorie intake and bodybuilders to better understand their diet plan. Since diabetics, especially type I patients, are unable or having trouble with producing insulin and other hormones related to blood glucose control, limit the intake of carbohydrate rigorously is necessary. But estimate the amount of carbohydrate by naked eyes is almost impossible. Moreover, the population of diabetics is growing tremendously nowadays. There are more than thirty millions diabetics in the US and more than one hundred millions diabetics in China! Thus, it is urgently needed to develop a tool to help diabetics control their diet and their life.
 
-3.	Method and expected result:
+**3.	Method and expected result:**
 
 This algorithm will apply both supervised and unsupervised learning methods. The system will first extract some key features of food images include but not limit to color, texture and BoF (bag-of-features). 
 
@@ -36,7 +36,7 @@ Finally, the system will calculate the nutrient content, such as carbohydrate, p
 
 The expected result of this project is a high-performance algorithm which can accurately recognize most type of food and calculate the nutrient content in it. The target accuracy is 70% on fifty kinds of food, 85% on thirty kinds of food. The calculation error of nutrient content is less than 20%. Moreover, a formal paper is also a goal of this project. 
 
-4.	Data Description:
+**4.	Data Description:**
 
 The training and testing data of this system is images of different kinds of food. To be more precisely, is pixels of images. 
 
@@ -44,7 +44,7 @@ At the beginning of the project, I will choose some easily distinguishable image
 
 At this stage, two dataset have been chosen to develop the prototype of this project. They are “Food-11” dataset and “”NUFOOD dataset. They are chosen because of following reasons: 1)the images in these two datasets are carefully labeled; 2)most of images come from real life, which make the algorithm applicable in daily life; 3)they both provide enough amount of training and testing data. 
 
-5.	Progress schedule:
+**5.	Progress schedule:**
 
 The project will be implementing on three stages.
 
@@ -66,7 +66,7 @@ The project will be implementing on three stages.
 
 Currently, the first stage is going on, the prototype is close to finishing.
 	
-6.	Reference:
+**6.	Reference:**
 The main reference including:
 [1] A FOOD IMAGE RECOGNITION SYSTEM WITH MULTIPLE KERNEL LEARNING
 Taichi Joutou and Keiji Yanai, Department of Computer Science, The University of Electro-Communications
