@@ -52,6 +52,7 @@ The project will be implementing on three stages.
 
 1.Preparing necessary knowledge, reference, programming language and the use of basic software. 
 2.Finishing the prototype design and programming. 
+
 3. Obtaining a baseline for the prototype on dataset “Food-11”	
 
 **Seconde stage——Optimization and extension**  **15th November**
