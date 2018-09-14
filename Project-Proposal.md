@@ -48,7 +48,7 @@ At this stage, two dataset have been chosen to develop the prototype of this pro
 
 The project will be implementing on three stages.
 
-** First stage——Prototype Designing and programming**	**Check point:1th October**
+**First stage——Prototype Designing and programming**	**Check point:1th October**
 
 1.Preparing necessary knowledge, reference, programming language and the use of basic software. 
 2.Finishing the prototype design and programming. 
