@@ -1,9 +1,15 @@
-Project proposal 
+Project proposal
+ 
 Project title: Food recognition and nutrients calculation system by Machine learning technique
+
 Course: Machine learning with network
+
 Name: Di Tian
+
 UIN: 327003947
+
 Statement: This proposal refers several papers, but the main idea is raised by the author independently.
+
 
 1.	Project Introduction:
 This project aims to develop an accurate algorithm which can accurately recognize different types of food and calculate the nutrients content, especially carbohydrate, protein and fat, in the food. This algorithm could be used to guide people to eat cleaner, healthier and more scientific. With this algorithm, we can develop an application either on ipad or mobile phone which provides an easy access for people to evaluate the nutrient value of their food.
