@@ -1,0 +1,2 @@
+As you stated, please do proofread the report and make sure to make as few as language mistakes.     
+It is not clear why you wanted to try this model stack idea, which does not seem to be too different from gradient boosting? Have you compared them?     
