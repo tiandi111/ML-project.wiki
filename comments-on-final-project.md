@@ -1,2 +1,3 @@
 As you stated, please do proofread the report and make sure to make as few as language mistakes.     
 It is not clear why you wanted to try this model stack idea, which does not seem to be too different from gradient boosting? Have you compared them?     
+Also, it is not clear how you cited papers. For example, why do you cite "deep forest" paper? In fact, I would be more interested in seeing the results from that.    
